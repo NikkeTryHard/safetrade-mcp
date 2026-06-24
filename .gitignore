@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+*.log
+safetrade.json
+keys/
+.DS_Store

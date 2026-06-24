@@ -1,0 +1,30 @@
+{
+  "name": "safetrade-mcp",
+  "version": "1.0.0",
+  "description": "Docs-driven SafeTrade REST API MCP server with internal secret handling and guarded withdraw mutations.",
+  "type": "module",
+  "bin": {
+    "safetrade-mcp": "./index.ts"
+  },
+  "scripts": {
+    "start": "bun run index.ts",
+    "self-test": "bun run index.ts --self-test",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "safetrade",
+    "safe.trade",
+    "peatio",
+    "crypto"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
